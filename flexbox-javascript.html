@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox and JavaScript</title>
+    <style>
+        body {
+            margin: 24px;
+            font-family: Arial, sans-serif;
+        }
+
+        #flex-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            max-width: 720px;
+            padding: 16px;
+        }
+
+        .flex-item {
+            flex: 1 1 120px;
+            padding: 40px 12px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Rutger CIT 212</h1>
+
+    <main id="flex-container">
+        <div class="flex-item" id="item-one">Item One</div>
+        <div class="flex-item" id="item-two">Item Two</div>
+        <div class="flex-item" id="item-three">Item Three</div>
+    </main>
+
+    <script>
+    
+        const container = document.querySelector("#flex-container");
+        const itemOne = document.querySelector("#item-one");
+        const itemTwo = document.querySelector("#item-two");
+        const itemThree = document.querySelector("#item-three");
+
+        container.style.backgroundColor = "#f1f5f9";
+        container.style.border = "3px solid #334155";
+
+        itemOne.style.backgroundColor = "#dbeafe";
+        itemOne.style.border = "3px solid #1d4ed8";
+
+        itemTwo.style.backgroundColor = "#dcfce7";
+        itemTwo.style.border = "3px dashed #15803d";
+
+        itemThree.style.backgroundColor = "#ffedd5";
+        itemThree.style.border = "3px dotted #9a3412";
+
+        container.style.borderRadius = "12px";
+    </script>
+</body>
+</html>
